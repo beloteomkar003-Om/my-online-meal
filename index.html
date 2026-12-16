@@ -1,0 +1,629 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="My Online Meal brings fresh, delicious meals to your table. Explore our menu, catering and food ordering services.">
+
+    <meta name="theme-color" content="#fffaf5">
+
+    <title>My Online Meal | Fresh Food, Made Simple</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="logo">
+                my<span>meal.</span>
+            </a>
+
+            <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#order" class="nav-order">
+                My Order <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="eyebrow">
+                        FRESH FOOD. HAPPY MOMENTS.
+                    </span>
+
+                    <h1>
+                        Good food.<br>
+                        <span>Good mood.</span>
+                    </h1>
+
+                    <p>
+                        Delicious meals, fresh ingredients and
+                        flavours you'll love. Enjoy good food
+                        without making things complicated.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">
+                            Explore Menu
+                        </a>
+
+                        <a href="#about" class="btn btn-outline">
+                            Discover More
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span>✦</span>
+                        Fresh ingredients · Made with care
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1000"
+                        alt="Fresh and colourful healthy meal">
+
+                    <div class="floating-card">
+                        <span class="floating-icon">✦</span>
+                        <div>
+                            <strong>Fresh & Tasty</strong>
+                            <small>Made with love</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="features">
+
+            <div class="container feature-grid">
+
+                <div class="feature-item">
+                    <span class="feature-icon">🥗</span>
+                    <div>
+                        <h3>Fresh Ingredients</h3>
+                        <p>Quality in every bite.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <span class="feature-icon">👨‍🍳</span>
+                    <div>
+                        <h3>Made With Care</h3>
+                        <p>Food prepared with passion.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <span class="feature-icon">🍽️</span>
+                    <div>
+                        <h3>Something For Everyone</h3>
+                        <p>Meals for every occasion.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU SECTION -->
+        <section class="menu-section section-padding" id="menu">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">OUR MENU</span>
+                    <h2>Made to make you <span>smile.</span></h2>
+                    <p>
+                        Explore a few of our favourite dishes,
+                        prepared to bring flavour to your day.
+                    </p>
+                </div>
+
+
+                <div class="menu-grid">
+
+                    <article class="menu-card">
+
+                        <div class="menu-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700"
+                                alt="Fresh vegetable salad">
+                            <span class="food-tag">Fresh choice</span>
+                        </div>
+
+                        <div class="menu-details">
+
+                            <div class="menu-title">
+                                <h3>Garden Fresh Salad</h3>
+                                <span class="price">₹149</span>
+                            </div>
+
+                            <p>
+                                Fresh vegetables, greens and a
+                                delicious dressing.
+                            </p>
+
+                            <button class="add-btn"
+                                type="button"
+                                data-name="Garden Fresh Salad"
+                                data-price="149">
+                                Add to Order <span>+</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="menu-card">
+
+                        <div class="menu-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+                                alt="Delicious burger">
+                            <span class="food-tag">Popular</span>
+                        </div>
+
+                        <div class="menu-details">
+
+                            <div class="menu-title">
+                                <h3>Classic Cheese Burger</h3>
+                                <span class="price">₹199</span>
+                            </div>
+
+                            <p>
+                                A juicy burger with cheese and
+                                fresh toppings.
+                            </p>
+
+                            <button class="add-btn"
+                                type="button"
+                                data-name="Classic Cheese Burger"
+                                data-price="199">
+                                Add to Order <span>+</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="menu-card">
+
+                        <div class="menu-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700"
+                                alt="Italian pasta dish">
+                            <span class="food-tag">Chef's pick</span>
+                        </div>
+
+                        <div class="menu-details">
+
+                            <div class="menu-title">
+                                <h3>Creamy Italian Pasta</h3>
+                                <span class="price">₹229</span>
+                            </div>
+
+                            <p>
+                                Creamy pasta with herbs and
+                                rich Italian flavours.
+                            </p>
+
+                            <button class="add-btn"
+                                type="button"
+                                data-name="Creamy Italian Pasta"
+                                data-price="229">
+                                Add to Order <span>+</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+        <section class="services-section section-padding" id="services">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">WHAT WE OFFER</span>
+                    <h2>Food made <span>easy.</span></h2>
+                    <p>
+                        From everyday meals to special gatherings,
+                        we've got something for you.
+                    </p>
+                </div>
+
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-icon">🍱</div>
+                        <h3>Food Ordering</h3>
+                        <p>
+                            Discover delicious meals and enjoy
+                            convenient food ordering.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🎉</div>
+                        <h3>Food Catering</h3>
+                        <p>
+                            Make your celebrations special with
+                            food catering for your events.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🍽️</div>
+                        <h3>Bulk Ordering</h3>
+                        <p>
+                            Food arrangements for offices,
+                            parties and large gatherings.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section section-padding" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=900"
+                        alt="Fresh food being prepared in a kitchen">
+                </div>
+
+                <div class="about-content">
+
+                    <span class="eyebrow">ABOUT MY ONLINE MEAL</span>
+
+                    <h2>
+                        Simple food.<br>
+                        <span>Beautiful moments.</span>
+                    </h2>
+
+                    <p>
+                        We believe good food brings people together.
+                        Our goal is to make delicious food experiences
+                        simple, enjoyable and memorable.
+                    </p>
+
+                    <p>
+                        Whether it's a quick meal, a family gathering
+                        or a special celebration, we're here to make
+                        every occasion a little more delicious.
+                    </p>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Get In Touch
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TESTIMONIALS SECTION -->
+        <section class="testimonial-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">KIND WORDS</span>
+                    <h2>Food brings us <span>together.</span></h2>
+                    <p>
+                        Sample testimonials for this demonstration website.
+                    </p>
+                </div>
+
+                <div class="testimonial-grid">
+
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "The food looks amazing and the
+                            website makes exploring the menu
+                            so simple."
+                        </p>
+                        <h3>Sample Customer</h3>
+                        <small>Demo testimonial</small>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "A clean and enjoyable food ordering
+                            experience with a lovely selection."
+                        </p>
+                        <h3>Sample Customer</h3>
+                        <small>Demo testimonial</small>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "A wonderful concept for people who
+                            appreciate delicious food."
+                        </p>
+                        <h3>Sample Customer</h3>
+                        <small>Demo testimonial</small>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ORDER SUMMARY -->
+        <section class="order-section section-padding" id="order">
+
+            <div class="container order-container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">YOUR SELECTION</span>
+                    <h2>Your food <span>basket.</span></h2>
+                    <p>
+                        Add your favourite dishes from the menu.
+                    </p>
+                </div>
+
+                <div class="order-box">
+
+                    <div id="order-items" aria-live="polite">
+                        <p class="empty-cart">
+                            Your basket is empty. Explore our menu
+                            to add something delicious!
+                        </p>
+                    </div>
+
+                    <div class="order-total">
+                        <strong>Total</strong>
+                        <strong id="cart-total">₹0</strong>
+                    </div>
+
+                    <button class="btn btn-primary order-submit"
+                        id="review-order" type="button">
+                        Review Demo Order
+                    </button>
+
+                    <p class="demo-notice" id="order-message" aria-live="polite">
+                        Demo only. No real order or payment will be made.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section section-padding" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">LET'S CONNECT</span>
+                    <h2>We'd love to <span>hear from you.</span></h2>
+                    <p>
+                        Have a question or planning an event?
+                        Send us a message.
+                    </p>
+                </div>
+
+
+                <div class="contact-container">
+
+                    <div class="contact-info">
+
+                        <h3>Get in touch</h3>
+
+                        <p>
+                            Have something in mind? We'd be happy
+                            to hear about it.
+                        </p>
+
+                        <div class="contact-detail">
+                            <span>✉</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>hello@example.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <span>☎</span>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+91 XXXXX XXXXX</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <span>⌖</span>
+                            <div>
+                                <strong>Location</strong>
+                                <p>Your City, India</p>
+                            </div>
+                        </div>
+
+                        <small>
+                            Replace the sample contact details
+                            with the real business information.
+                        </small>
+
+                    </div>
+
+
+                    <form class="contact-form" id="contact-form">
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name"
+                                name="name"
+                                placeholder="Enter your name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone"
+                                name="phone"
+                                placeholder="Enter your phone number"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="How can we help you?"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message →
+                        </button>
+
+                        <p id="form-message"
+                            class="form-message"
+                            aria-live="polite"></p>
+
+                        <small>
+                            Demonstration form only. Messages are
+                            not sent to a server.
+                        </small>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    my<span>meal.</span>
+                </a>
+
+                <p>
+                    Fresh food, happy moments.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                Copyright © <span id="current-year">2026</span>
+                My Online Meal. All rights reserved.
+            </p>
+            <p>Designed with care.</p>
+        </div>
+
+    </footer>
+
+
+    <button id="back-to-top"
+        class="back-to-top"
+        aria-label="Back to top">
+        ↑
+    </button>
+
+</body>
+</html>
